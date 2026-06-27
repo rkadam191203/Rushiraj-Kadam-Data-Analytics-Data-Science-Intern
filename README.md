@@ -1,4 +1,6 @@
-# Rushiraj-Kadam-Data-Analytics-Data-Science-Intern# Hi there 👋, I'm Rushiraj Kadam
+# Rushiraj-Kadam-Data-Analytics-Data-Science-Intern# 
+
+Hi there 👋, I'm Rushiraj Kadam
 
 ## 🚀 Aspiring Data Scientist | Data Analyst
 
